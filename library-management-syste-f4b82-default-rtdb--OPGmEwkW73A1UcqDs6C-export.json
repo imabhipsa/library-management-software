@@ -1,0 +1,51 @@
+{
+  "accessionNumber": "1",
+  "action": "update",
+  "authors": [
+    "A Book Auth 1",
+    "A Book Auth 2"
+  ],
+  "available": true,
+  "billedDate": "2025-05-16T00:00:00.000Z",
+  "billedNumber": "BL-1200",
+  "bookSource": "BBSR",
+  "borrowedCount": 0,
+  "condition": "paid",
+  "cost": 99,
+  "createdAt": "2025-05-02T16:16:31.157Z",
+  "createdBy": "Tv2namKXFTfdynEGIuJcN53aNoz2",
+  "edition": "1ST",
+  "id": "-OPGmEwkW73A1UcqDs6C",
+  "isbn": "978-81-8488-389-3",
+  "language": "odia",
+  "lastModifiedFrom": {
+    "device": {
+      "browser": "chrome",
+      "os": "Win32",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "timezone": "Asia/Calcutta"
+  },
+  "length": 16,
+  "location": "Dubai",
+  "name": "Book one",
+  "place": "Mumbai",
+  "preliminaryPages": "XX",
+  "publisher": "HIMALAYA PUBLISHING HOUSE",
+  "status": "available",
+  "stockQuantity": 1,
+  "subjectCategory": "mathematics",
+  "systemInfo": {
+    "device": {
+      "browser": "chrome",
+      "os": "MacIntel",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+    },
+    "timezone": "Asia/Calcutta"
+  },
+  "totalPages": 999,
+  "type": "book",
+  "updatedAt": "2025-05-05T07:01:59.909Z",
+  "updatedBy": "Tv2namKXFTfdynEGIuJcN53aNoz2",
+  "year": 2025
+}

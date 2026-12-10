@@ -1,0 +1,13 @@
+ACCESSION_NUMBER,BOOK_NAME,AUTHOR_1,AUTHOR_2,AUTHOR_3,PLACE,PUBLISHER,EDITION,YEAR,PRELIMINARY_PAGES,TOTAL_PAGES,LENGTH,STOCK_QUANTITY,ISBN,COST,BILLED_DATE,LOCATION
+BK0146161,Clean Code: A Handbook of Agile Software,Robert C. Martin,Martin Fowler,,BOSTON,Pearson Education,1ST,2023,XVI,464,23 CM,2,978-0132350884,599,15-02-2024,R-01,S-1
+BK0246162,The Psychology of Money,Morgan Housel,,,NEW YORK,Harriman House,3RD,2023,XII,256,22 CM,3,978-0857197689,450,15-02-2024,R-01,S-2
+,Introduction to Machine Learning,Andrew Ng,,,,Stanford Press,,2024,,400,,,,,15-02-2024,R-02,S-1
+BK0446164,Deep Learning,Ian Goodfellow,Yoshua Bengio,Aaron Courville,CAMBRIDGE,MIT Press,4TH,2022,XX,775,25 CM,2,978-0262035613,899,15-02-2024,R-02,S-2
+,The Art of Programming,,,,,,,,,,,1,,,,R-03,S-1
+BK0646166,Data Science for Business,Foster Provost,Tom Fawcett,,NEW YORK,O'Reilly Media,2ND,2023,XVIII,414,23 CM,2,978-1449361327,699,15-02-2024,R-03,S-2
+,Python Basics,John Smith,,,,,,,,,,,,,15-02-2024,
+BK0846168,The Art of Computer Programming,Donald E. Knuth,,,BOSTON,Addison-Wesley,3RD,2022,XXIV,672,26 CM,1,978-0201896831,1299,15-02-2024,R-04,S-2
+,Web Development Fundamentals,,,,,,,,,,,,,,15-02-2024,
+BK0946169,JavaScript: The Good Parts,Douglas Crockford,,,,,1ST,,,,,,,,15-02-2024,R-05,S-1
+,Database Management Systems,Abraham Silberschatz,Henry Korth,,,,,,,,,,2,,,
+BK1046170,Design Patterns,,,,,,,,,,,,,,15-02-2024,
